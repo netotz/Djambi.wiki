@@ -1,0 +1,1 @@
+En el archivo descargable se encuentra una carpeta con 2 manuales dentro, uno contiene las reglas del juego en general, y el otro las instrucciones para jugarlo en consola.
